@@ -91,6 +91,7 @@ const MODEL_MAPPING = {
   'min-max-3.1-flash': 'minimaxai/minimax-m3.1-flash',
   'mistral-large-4': 'mistralai/mistral-large-4-1t-a52b',
   'kimi-3.1-pro': 'moonshotai/kimi-k3.1-pro',
+  'inkling-2-mini': 'thinkingmachines/inkling-2-mini',
 
   // Vision-Modelle — nur Modelle, die erfolgreich auf Chat-Completions antworten.
   // Getestet am: 2026-09-17 — meta/llama-3.2-11b-vision-instruct: HTTP 200 ✓
